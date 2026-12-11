@@ -54,6 +54,7 @@ PDML provides a common foundation for more advanced mods while making installati
 - [PAYDAY 3 Modding Documentation](https://payday3-modding.github.io/Documentation/payday3-modding/index.html)
 - [PAYDAY 3 Modkit](https://github.com/PAYDAY3-Modding/PD3-Modkit)
 - [PDML](https://modworkshop.net/mod/59255)
+- [Discord](https://discord.gg/23Sx8KtGkW)
 
 ## Get Involved
 
